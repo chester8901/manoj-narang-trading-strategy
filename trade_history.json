@@ -8331,5 +8331,270 @@
         "evaluated_trades": 72,
         "winning_trades": 34,
         "last_week_pnl": -5.25
+    },
+    {
+        "date": "2026-11-13",
+        "universe_size": 503,
+        "long_count": 12,
+        "short_count": 24,
+        "long_signals": [
+            {
+                "ticker": "ALB",
+                "return_5d": -5.76,
+                "allocation": 5.76,
+                "price": 93.53,
+                "status": "executed"
+            },
+            {
+                "ticker": "COIN",
+                "return_5d": -5.28,
+                "allocation": 5.28,
+                "price": 127.64,
+                "status": "rejected"
+            },
+            {
+                "ticker": "DVA",
+                "return_5d": -8.77,
+                "allocation": 8.77,
+                "price": 174.56,
+                "status": "executed"
+            },
+            {
+                "ticker": "FSLR",
+                "return_5d": -14.79,
+                "allocation": 14.79,
+                "price": 171.39,
+                "status": "rejected"
+            },
+            {
+                "ticker": "GPN",
+                "return_5d": -5.65,
+                "allocation": 5.65,
+                "price": 91.9,
+                "status": "executed"
+            },
+            {
+                "ticker": "LEN",
+                "return_5d": -5.78,
+                "allocation": 5.78,
+                "price": 83.61,
+                "status": "executed"
+            },
+            {
+                "ticker": "MRNA",
+                "return_5d": -12.12,
+                "allocation": 12.12,
+                "price": 223.37,
+                "status": "rejected"
+            },
+            {
+                "ticker": "NEM",
+                "return_5d": -6.43,
+                "allocation": 6.43,
+                "price": 113.14,
+                "status": "rejected"
+            },
+            {
+                "ticker": "NVDA",
+                "return_5d": -12.75,
+                "allocation": 12.75,
+                "price": 162.85,
+                "status": "rejected"
+            },
+            {
+                "ticker": "NVR",
+                "return_5d": -7.06,
+                "allocation": 7.06,
+                "price": 5853.92,
+                "status": "executed"
+            },
+            {
+                "ticker": "SKYD",
+                "return_5d": -6.12,
+                "allocation": 6.12,
+                "price": 7.52,
+                "status": "executed"
+            },
+            {
+                "ticker": "SMCI",
+                "return_5d": -6.59,
+                "allocation": 6.59,
+                "price": 26.86,
+                "status": "rejected"
+            }
+        ],
+        "short_signals": [
+            {
+                "ticker": "AMAT",
+                "return_5d": 11.35,
+                "allocation": 11.35,
+                "price": 370.5,
+                "status": "rejected"
+            },
+            {
+                "ticker": "AMD",
+                "return_5d": 18.93,
+                "allocation": 18.93,
+                "price": 534.06,
+                "status": "rejected"
+            },
+            {
+                "ticker": "ANET",
+                "return_5d": 15.51,
+                "allocation": 15.51,
+                "price": 197.29,
+                "status": "executed"
+            },
+            {
+                "ticker": "AVGO",
+                "return_5d": 18.16,
+                "allocation": 18.16,
+                "price": 347.01,
+                "status": "rejected"
+            },
+            {
+                "ticker": "BE",
+                "return_5d": 10.82,
+                "allocation": 10.82,
+                "price": 191.99,
+                "status": "rejected"
+            },
+            {
+                "ticker": "CHTR",
+                "return_5d": 17.21,
+                "allocation": 17.21,
+                "price": 138.39,
+                "status": "executed"
+            },
+            {
+                "ticker": "CEG",
+                "return_5d": 12.1,
+                "allocation": 12.1,
+                "price": 280.2,
+                "status": "executed"
+            },
+            {
+                "ticker": "CIEN",
+                "return_5d": 15.26,
+                "allocation": 15.26,
+                "price": 280.54,
+                "status": "rejected"
+            },
+            {
+                "ticker": "COHR",
+                "return_5d": 13.14,
+                "allocation": 13.14,
+                "price": 218.15,
+                "status": "rejected"
+            },
+            {
+                "ticker": "DVN",
+                "return_5d": 10.35,
+                "allocation": 10.35,
+                "price": 46.58,
+                "status": "rejected"
+            },
+            {
+                "ticker": "P",
+                "return_5d": 11.62,
+                "allocation": 11.62,
+                "price": 107.99,
+                "status": "rejected"
+            },
+            {
+                "ticker": "LITE",
+                "return_5d": 10.77,
+                "allocation": 10.77,
+                "price": 596.62,
+                "status": "executed"
+            },
+            {
+                "ticker": "LRCX",
+                "return_5d": 12.71,
+                "allocation": 12.71,
+                "price": 225.92,
+                "status": "rejected"
+            },
+            {
+                "ticker": "MPC",
+                "return_5d": 11.24,
+                "allocation": 11.24,
+                "price": 414.65,
+                "status": "rejected"
+            },
+            {
+                "ticker": "MPWR",
+                "return_5d": 16.81,
+                "allocation": 16.81,
+                "price": 1390.54,
+                "status": "executed"
+            },
+            {
+                "ticker": "MRVL",
+                "return_5d": 11.02,
+                "allocation": 11.02,
+                "price": 156.76,
+                "status": "executed"
+            },
+            {
+                "ticker": "MU",
+                "return_5d": 12.8,
+                "allocation": 12.8,
+                "price": 778.31,
+                "status": "rejected"
+            },
+            {
+                "ticker": "ON",
+                "return_5d": 12.24,
+                "allocation": 12.24,
+                "price": 71.06,
+                "status": "rejected"
+            },
+            {
+                "ticker": "PWR",
+                "return_5d": 11.3,
+                "allocation": 11.3,
+                "price": 602.01,
+                "status": "executed"
+            },
+            {
+                "ticker": "STX",
+                "return_5d": 14.6,
+                "allocation": 14.6,
+                "price": 528.29,
+                "status": "rejected"
+            },
+            {
+                "ticker": "TER",
+                "return_5d": 14.36,
+                "allocation": 14.36,
+                "price": 249.55,
+                "status": "executed"
+            },
+            {
+                "ticker": "TRGP",
+                "return_5d": 12.37,
+                "allocation": 12.37,
+                "price": 297.33,
+                "status": "rejected"
+            },
+            {
+                "ticker": "VRT",
+                "return_5d": 10.51,
+                "allocation": 10.51,
+                "price": 202.07,
+                "status": "executed"
+            },
+            {
+                "ticker": "WDC",
+                "return_5d": 12.08,
+                "allocation": 12.08,
+                "price": 295.65,
+                "status": "rejected"
+            }
+        ],
+        "evaluated_trades": 141,
+        "winning_trades": 119,
+        "last_week_pnl": 96.96
     }
 ]
