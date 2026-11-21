@@ -8596,5 +8596,2020 @@
         "evaluated_trades": 141,
         "winning_trades": 119,
         "last_week_pnl": 96.96
+    },
+    {
+        "date": "2026-11-20",
+        "universe_size": 503,
+        "long_count": 285,
+        "short_count": 1,
+        "long_signals": [
+            {
+                "ticker": "ABNB",
+                "return_5d": -8.79,
+                "allocation": 8.79,
+                "price": 170.36,
+                "status": "executed"
+            },
+            {
+                "ticker": "ABT",
+                "return_5d": -5.09,
+                "allocation": 5.09,
+                "price": 103.0,
+                "status": "executed"
+            },
+            {
+                "ticker": "ACN",
+                "return_5d": -11.71,
+                "allocation": 11.71,
+                "price": 221.17,
+                "status": "executed"
+            },
+            {
+                "ticker": "ADBE",
+                "return_5d": -10.44,
+                "allocation": 10.44,
+                "price": 217.71,
+                "status": "executed"
+            },
+            {
+                "ticker": "ADI",
+                "return_5d": -13.08,
+                "allocation": 13.08,
+                "price": 345.92,
+                "status": "executed"
+            },
+            {
+                "ticker": "ADM",
+                "return_5d": -7.47,
+                "allocation": 7.47,
+                "price": 66.95,
+                "status": "executed"
+            },
+            {
+                "ticker": "ADSK",
+                "return_5d": -7.54,
+                "allocation": 7.54,
+                "price": 244.48,
+                "status": "executed"
+            },
+            {
+                "ticker": "ALB",
+                "return_5d": -14.79,
+                "allocation": 14.79,
+                "price": 79.7,
+                "status": "rejected"
+            },
+            {
+                "ticker": "ALGN",
+                "return_5d": -7.81,
+                "allocation": 7.81,
+                "price": 155.17,
+                "status": "executed"
+            },
+            {
+                "ticker": "AMAT",
+                "return_5d": -18.2,
+                "allocation": 18.2,
+                "price": 302.63,
+                "status": "executed"
+            },
+            {
+                "ticker": "AMD",
+                "return_5d": -20.54,
+                "allocation": 20.54,
+                "price": 424.39,
+                "status": "executed"
+            },
+            {
+                "ticker": "AME",
+                "return_5d": -7.93,
+                "allocation": 7.93,
+                "price": 222.9,
+                "status": "executed"
+            },
+            {
+                "ticker": "AMGN",
+                "return_5d": -6.45,
+                "allocation": 6.45,
+                "price": 435.64,
+                "status": "executed"
+            },
+            {
+                "ticker": "AMP",
+                "return_5d": -7.54,
+                "allocation": 7.54,
+                "price": 480.29,
+                "status": "executed"
+            },
+            {
+                "ticker": "AMZN",
+                "return_5d": -7.44,
+                "allocation": 7.44,
+                "price": 246.82,
+                "status": "executed"
+            },
+            {
+                "ticker": "ANET",
+                "return_5d": -15.04,
+                "allocation": 15.04,
+                "price": 167.62,
+                "status": "rejected"
+            },
+            {
+                "ticker": "APA",
+                "return_5d": -7.04,
+                "allocation": 7.04,
+                "price": 45.03,
+                "status": "executed"
+            },
+            {
+                "ticker": "APD",
+                "return_5d": -6.14,
+                "allocation": 6.14,
+                "price": 297.09,
+                "status": "executed"
+            },
+            {
+                "ticker": "APH",
+                "return_5d": -10.88,
+                "allocation": 10.88,
+                "price": 69.72,
+                "status": "executed"
+            },
+            {
+                "ticker": "APO",
+                "return_5d": -9.54,
+                "allocation": 9.54,
+                "price": 111.16,
+                "status": "executed"
+            },
+            {
+                "ticker": "APP",
+                "return_5d": -14.86,
+                "allocation": 14.86,
+                "price": 348.29,
+                "status": "executed"
+            },
+            {
+                "ticker": "APTV",
+                "return_5d": -8.83,
+                "allocation": 8.83,
+                "price": 35.33,
+                "status": "executed"
+            },
+            {
+                "ticker": "ARE",
+                "return_5d": -8.3,
+                "allocation": 8.3,
+                "price": 40.2,
+                "status": "executed"
+            },
+            {
+                "ticker": "ARES",
+                "return_5d": -8.4,
+                "allocation": 8.4,
+                "price": 123.3,
+                "status": "executed"
+            },
+            {
+                "ticker": "AVGO",
+                "return_5d": -12.28,
+                "allocation": 12.28,
+                "price": 304.41,
+                "status": "executed"
+            },
+            {
+                "ticker": "AXON",
+                "return_5d": -7.7,
+                "allocation": 7.7,
+                "price": 291.14,
+                "status": "executed"
+            },
+            {
+                "ticker": "AXP",
+                "return_5d": -5.9,
+                "allocation": 5.9,
+                "price": 301.7,
+                "status": "executed"
+            },
+            {
+                "ticker": "BA",
+                "return_5d": -9.1,
+                "allocation": 9.1,
+                "price": 155.89,
+                "status": "executed"
+            },
+            {
+                "ticker": "BAC",
+                "return_5d": -7.8,
+                "allocation": 7.8,
+                "price": 47.04,
+                "status": "executed"
+            },
+            {
+                "ticker": "BBY",
+                "return_5d": -5.88,
+                "allocation": 5.88,
+                "price": 97.95,
+                "status": "executed"
+            },
+            {
+                "ticker": "BE",
+                "return_5d": -25.83,
+                "allocation": 25.83,
+                "price": 142.39,
+                "status": "executed"
+            },
+            {
+                "ticker": "BG",
+                "return_5d": -9.92,
+                "allocation": 9.92,
+                "price": 90.9,
+                "status": "executed"
+            },
+            {
+                "ticker": "BKNG",
+                "return_5d": -9.19,
+                "allocation": 9.19,
+                "price": 144.91,
+                "status": "executed"
+            },
+            {
+                "ticker": "BKR",
+                "return_5d": -9.36,
+                "allocation": 9.36,
+                "price": 44.81,
+                "status": "executed"
+            },
+            {
+                "ticker": "BLK",
+                "return_5d": -9.91,
+                "allocation": 9.91,
+                "price": 1101.72,
+                "status": "executed"
+            },
+            {
+                "ticker": "BMY",
+                "return_5d": -7.3,
+                "allocation": 7.3,
+                "price": 58.8,
+                "status": "executed"
+            },
+            {
+                "ticker": "BNY",
+                "return_5d": -7.93,
+                "allocation": 7.93,
+                "price": 141.24,
+                "status": "executed"
+            },
+            {
+                "ticker": "BR",
+                "return_5d": -5.74,
+                "allocation": 5.74,
+                "price": 181.41,
+                "status": "executed"
+            },
+            {
+                "ticker": "BSX",
+                "return_5d": -5.32,
+                "allocation": 5.32,
+                "price": 41.98,
+                "status": "executed"
+            },
+            {
+                "ticker": "BX",
+                "return_5d": -7.81,
+                "allocation": 7.81,
+                "price": 110.8,
+                "status": "executed"
+            },
+            {
+                "ticker": "CARR",
+                "return_5d": -7.82,
+                "allocation": 7.82,
+                "price": 49.96,
+                "status": "executed"
+            },
+            {
+                "ticker": "CAT",
+                "return_5d": -14.95,
+                "allocation": 14.95,
+                "price": 510.45,
+                "status": "executed"
+            },
+            {
+                "ticker": "CCL",
+                "return_5d": -9.03,
+                "allocation": 9.03,
+                "price": 26.59,
+                "status": "executed"
+            },
+            {
+                "ticker": "CDNS",
+                "return_5d": -12.83,
+                "allocation": 12.83,
+                "price": 281.58,
+                "status": "executed"
+            },
+            {
+                "ticker": "CDW",
+                "return_5d": -5.75,
+                "allocation": 5.75,
+                "price": 161.78,
+                "status": "executed"
+            },
+            {
+                "ticker": "CF",
+                "return_5d": -7.2,
+                "allocation": 7.2,
+                "price": 115.53,
+                "status": "executed"
+            },
+            {
+                "ticker": "CHTR",
+                "return_5d": -6.98,
+                "allocation": 6.98,
+                "price": 128.73,
+                "status": "rejected"
+            },
+            {
+                "ticker": "CNC",
+                "return_5d": -10.51,
+                "allocation": 10.51,
+                "price": 63.78,
+                "status": "executed"
+            },
+            {
+                "ticker": "COF",
+                "return_5d": -8.04,
+                "allocation": 8.04,
+                "price": 178.66,
+                "status": "executed"
+            },
+            {
+                "ticker": "COR",
+                "return_5d": -5.55,
+                "allocation": 5.55,
+                "price": 339.09,
+                "status": "executed"
+            },
+            {
+                "ticker": "CRL",
+                "return_5d": -7.0,
+                "allocation": 7.0,
+                "price": 314.32,
+                "status": "executed"
+            },
+            {
+                "ticker": "CVNA",
+                "return_5d": -11.77,
+                "allocation": 11.77,
+                "price": 63.85,
+                "status": "executed"
+            },
+            {
+                "ticker": "GOOG",
+                "return_5d": -9.75,
+                "allocation": 9.75,
+                "price": 264.0,
+                "status": "executed"
+            },
+            {
+                "ticker": "GOOGL",
+                "return_5d": -10.31,
+                "allocation": 10.31,
+                "price": 265.29,
+                "status": "executed"
+            },
+            {
+                "ticker": "XYZ",
+                "return_5d": -17.64,
+                "allocation": 17.64,
+                "price": 69.66,
+                "status": "executed"
+            },
+            {
+                "ticker": "C",
+                "return_5d": -10.8,
+                "allocation": 10.8,
+                "price": 110.62,
+                "status": "executed"
+            },
+            {
+                "ticker": "CCI",
+                "return_5d": -9.28,
+                "allocation": 9.28,
+                "price": 82.4,
+                "status": "executed"
+            },
+            {
+                "ticker": "CEG",
+                "return_5d": -15.14,
+                "allocation": 15.14,
+                "price": 237.41,
+                "status": "rejected"
+            },
+            {
+                "ticker": "CFG",
+                "return_5d": -10.04,
+                "allocation": 10.04,
+                "price": 58.71,
+                "status": "executed"
+            },
+            {
+                "ticker": "CI",
+                "return_5d": -8.79,
+                "allocation": 8.79,
+                "price": 270.9,
+                "status": "executed"
+            },
+            {
+                "ticker": "CIEN",
+                "return_5d": -16.46,
+                "allocation": 16.46,
+                "price": 234.37,
+                "status": "executed"
+            },
+            {
+                "ticker": "CMI",
+                "return_5d": -10.74,
+                "allocation": 10.74,
+                "price": 403.61,
+                "status": "executed"
+            },
+            {
+                "ticker": "COHR",
+                "return_5d": -14.18,
+                "allocation": 14.18,
+                "price": 187.22,
+                "status": "executed"
+            },
+            {
+                "ticker": "COIN",
+                "return_5d": -20.12,
+                "allocation": 20.12,
+                "price": 101.97,
+                "status": "executed"
+            },
+            {
+                "ticker": "COO",
+                "return_5d": -6.02,
+                "allocation": 6.02,
+                "price": 58.88,
+                "status": "executed"
+            },
+            {
+                "ticker": "CPAY",
+                "return_5d": -7.01,
+                "allocation": 7.01,
+                "price": 429.84,
+                "status": "executed"
+            },
+            {
+                "ticker": "CRH",
+                "return_5d": -5.49,
+                "allocation": 5.49,
+                "price": 88.05,
+                "status": "executed"
+            },
+            {
+                "ticker": "CSCO",
+                "return_5d": -5.23,
+                "allocation": 5.23,
+                "price": 90.64,
+                "status": "executed"
+            },
+            {
+                "ticker": "CSX",
+                "return_5d": -5.67,
+                "allocation": 5.67,
+                "price": 49.1,
+                "status": "executed"
+            },
+            {
+                "ticker": "CTSH",
+                "return_5d": -7.86,
+                "allocation": 7.86,
+                "price": 58.06,
+                "status": "executed"
+            },
+            {
+                "ticker": "CVS",
+                "return_5d": -9.52,
+                "allocation": 9.52,
+                "price": 80.84,
+                "status": "executed"
+            },
+            {
+                "ticker": "DAL",
+                "return_5d": -7.23,
+                "allocation": 7.23,
+                "price": 80.01,
+                "status": "executed"
+            },
+            {
+                "ticker": "DASH",
+                "return_5d": -11.03,
+                "allocation": 11.03,
+                "price": 152.6,
+                "status": "executed"
+            },
+            {
+                "ticker": "DD",
+                "return_5d": -5.43,
+                "allocation": 5.43,
+                "price": 145.43,
+                "status": "executed"
+            },
+            {
+                "ticker": "DDOG",
+                "return_5d": -14.55,
+                "allocation": 14.55,
+                "price": 157.37,
+                "status": "executed"
+            },
+            {
+                "ticker": "DE",
+                "return_5d": -9.55,
+                "allocation": 9.55,
+                "price": 609.25,
+                "status": "executed"
+            },
+            {
+                "ticker": "DECK",
+                "return_5d": -10.23,
+                "allocation": 10.23,
+                "price": 77.94,
+                "status": "executed"
+            },
+            {
+                "ticker": "DELL",
+                "return_5d": -19.3,
+                "allocation": 19.3,
+                "price": 278.02,
+                "status": "executed"
+            },
+            {
+                "ticker": "DHR",
+                "return_5d": -5.43,
+                "allocation": 5.43,
+                "price": 220.36,
+                "status": "executed"
+            },
+            {
+                "ticker": "DLR",
+                "return_5d": -9.74,
+                "allocation": 9.74,
+                "price": 162.46,
+                "status": "executed"
+            },
+            {
+                "ticker": "DOV",
+                "return_5d": -7.46,
+                "allocation": 7.46,
+                "price": 194.29,
+                "status": "executed"
+            },
+            {
+                "ticker": "DOW",
+                "return_5d": -12.14,
+                "allocation": 12.14,
+                "price": 29.03,
+                "status": "executed"
+            },
+            {
+                "ticker": "DVA",
+                "return_5d": -7.75,
+                "allocation": 7.75,
+                "price": 161.03,
+                "status": "rejected"
+            },
+            {
+                "ticker": "DVN",
+                "return_5d": -10.82,
+                "allocation": 10.82,
+                "price": 41.54,
+                "status": "executed"
+            },
+            {
+                "ticker": "ECHO",
+                "return_5d": -15.74,
+                "allocation": 15.74,
+                "price": 84.26,
+                "status": "executed"
+            },
+            {
+                "ticker": "EFX",
+                "return_5d": -5.81,
+                "allocation": 5.81,
+                "price": 177.19,
+                "status": "executed"
+            },
+            {
+                "ticker": "EL",
+                "return_5d": -11.0,
+                "allocation": 11.0,
+                "price": 99.46,
+                "status": "executed"
+            },
+            {
+                "ticker": "ELV",
+                "return_5d": -8.19,
+                "allocation": 8.19,
+                "price": 394.48,
+                "status": "executed"
+            },
+            {
+                "ticker": "EME",
+                "return_5d": -8.5,
+                "allocation": 8.5,
+                "price": 603.32,
+                "status": "executed"
+            },
+            {
+                "ticker": "EMR",
+                "return_5d": -9.29,
+                "allocation": 9.29,
+                "price": 150.93,
+                "status": "executed"
+            },
+            {
+                "ticker": "EOG",
+                "return_5d": -6.14,
+                "allocation": 6.14,
+                "price": 148.6,
+                "status": "executed"
+            },
+            {
+                "ticker": "EQIX",
+                "return_5d": -7.66,
+                "allocation": 7.66,
+                "price": 968.22,
+                "status": "executed"
+            },
+            {
+                "ticker": "EQT",
+                "return_5d": -7.42,
+                "allocation": 7.42,
+                "price": 48.89,
+                "status": "executed"
+            },
+            {
+                "ticker": "ETN",
+                "return_5d": -11.8,
+                "allocation": 11.8,
+                "price": 311.33,
+                "status": "executed"
+            },
+            {
+                "ticker": "ETR",
+                "return_5d": -6.09,
+                "allocation": 6.09,
+                "price": 104.38,
+                "status": "executed"
+            },
+            {
+                "ticker": "EXE",
+                "return_5d": -8.2,
+                "allocation": 8.2,
+                "price": 81.27,
+                "status": "executed"
+            },
+            {
+                "ticker": "EXPE",
+                "return_5d": -8.74,
+                "allocation": 8.74,
+                "price": 234.96,
+                "status": "executed"
+            },
+            {
+                "ticker": "FAST",
+                "return_5d": -8.3,
+                "allocation": 8.3,
+                "price": 50.61,
+                "status": "executed"
+            },
+            {
+                "ticker": "FDS",
+                "return_5d": -6.24,
+                "allocation": 6.24,
+                "price": 311.93,
+                "status": "executed"
+            },
+            {
+                "ticker": "FDX",
+                "return_5d": -6.22,
+                "allocation": 6.22,
+                "price": 303.99,
+                "status": "executed"
+            },
+            {
+                "ticker": "FDXF",
+                "return_5d": -11.49,
+                "allocation": 11.49,
+                "price": 118.54,
+                "status": "executed"
+            },
+            {
+                "ticker": "FERG",
+                "return_5d": -6.18,
+                "allocation": 6.18,
+                "price": 240.62,
+                "status": "executed"
+            },
+            {
+                "ticker": "FIS",
+                "return_5d": -12.56,
+                "allocation": 12.56,
+                "price": 25.83,
+                "status": "executed"
+            },
+            {
+                "ticker": "FISV",
+                "return_5d": -12.39,
+                "allocation": 12.39,
+                "price": 55.88,
+                "status": "executed"
+            },
+            {
+                "ticker": "FITB",
+                "return_5d": -9.38,
+                "allocation": 9.38,
+                "price": 49.39,
+                "status": "executed"
+            },
+            {
+                "ticker": "FIX",
+                "return_5d": -6.29,
+                "allocation": 6.29,
+                "price": 1042.47,
+                "status": "executed"
+            },
+            {
+                "ticker": "FLEX",
+                "return_5d": -11.66,
+                "allocation": 11.66,
+                "price": 66.24,
+                "status": "executed"
+            },
+            {
+                "ticker": "FSLR",
+                "return_5d": -19.72,
+                "allocation": 19.72,
+                "price": 137.59,
+                "status": "executed"
+            },
+            {
+                "ticker": "GLW",
+                "return_5d": -17.27,
+                "allocation": 17.27,
+                "price": 94.38,
+                "status": "executed"
+            },
+            {
+                "ticker": "P",
+                "return_5d": -14.76,
+                "allocation": 14.76,
+                "price": 92.05,
+                "status": "executed"
+            },
+            {
+                "ticker": "XOM",
+                "return_5d": -5.62,
+                "allocation": 5.62,
+                "price": 159.99,
+                "status": "executed"
+            },
+            {
+                "ticker": "BEN",
+                "return_5d": -11.05,
+                "allocation": 11.05,
+                "price": 32.04,
+                "status": "executed"
+            },
+            {
+                "ticker": "F",
+                "return_5d": -6.21,
+                "allocation": 6.21,
+                "price": 11.17,
+                "status": "executed"
+            },
+            {
+                "ticker": "FCX",
+                "return_5d": -22.37,
+                "allocation": 22.37,
+                "price": 45.99,
+                "status": "executed"
+            },
+            {
+                "ticker": "FOX",
+                "return_5d": -8.13,
+                "allocation": 8.13,
+                "price": 56.14,
+                "status": "executed"
+            },
+            {
+                "ticker": "FOXA",
+                "return_5d": -8.05,
+                "allocation": 8.05,
+                "price": 62.91,
+                "status": "executed"
+            },
+            {
+                "ticker": "FTV",
+                "return_5d": -5.54,
+                "allocation": 5.54,
+                "price": 64.16,
+                "status": "executed"
+            },
+            {
+                "ticker": "GD",
+                "return_5d": -6.04,
+                "allocation": 6.04,
+                "price": 341.5,
+                "status": "executed"
+            },
+            {
+                "ticker": "GDDY",
+                "return_5d": -12.78,
+                "allocation": 12.78,
+                "price": 99.53,
+                "status": "executed"
+            },
+            {
+                "ticker": "GE",
+                "return_5d": -6.69,
+                "allocation": 6.69,
+                "price": 309.62,
+                "status": "executed"
+            },
+            {
+                "ticker": "GEV",
+                "return_5d": -12.92,
+                "allocation": 12.92,
+                "price": 699.33,
+                "status": "executed"
+            },
+            {
+                "ticker": "GL",
+                "return_5d": -5.66,
+                "allocation": 5.66,
+                "price": 151.65,
+                "status": "executed"
+            },
+            {
+                "ticker": "GM",
+                "return_5d": -8.48,
+                "allocation": 8.48,
+                "price": 78.71,
+                "status": "executed"
+            },
+            {
+                "ticker": "GRMN",
+                "return_5d": -5.3,
+                "allocation": 5.3,
+                "price": 268.04,
+                "status": "executed"
+            },
+            {
+                "ticker": "GS",
+                "return_5d": -13.73,
+                "allocation": 13.73,
+                "price": 790.69,
+                "status": "executed"
+            },
+            {
+                "ticker": "HAL",
+                "return_5d": -9.62,
+                "allocation": 9.62,
+                "price": 30.53,
+                "status": "executed"
+            },
+            {
+                "ticker": "HAS",
+                "return_5d": -6.2,
+                "allocation": 6.2,
+                "price": 112.41,
+                "status": "executed"
+            },
+            {
+                "ticker": "HBAN",
+                "return_5d": -9.73,
+                "allocation": 9.73,
+                "price": 14.28,
+                "status": "executed"
+            },
+            {
+                "ticker": "HII",
+                "return_5d": -8.46,
+                "allocation": 8.46,
+                "price": 280.34,
+                "status": "executed"
+            },
+            {
+                "ticker": "HONA",
+                "return_5d": -8.67,
+                "allocation": 8.67,
+                "price": 150.71,
+                "status": "executed"
+            },
+            {
+                "ticker": "HPE",
+                "return_5d": -15.28,
+                "allocation": 15.28,
+                "price": 40.91,
+                "status": "executed"
+            },
+            {
+                "ticker": "HST",
+                "return_5d": -5.49,
+                "allocation": 5.49,
+                "price": 24.1,
+                "status": "executed"
+            },
+            {
+                "ticker": "HUBB",
+                "return_5d": -7.63,
+                "allocation": 7.63,
+                "price": 403.66,
+                "status": "executed"
+            },
+            {
+                "ticker": "HUM",
+                "return_5d": -13.33,
+                "allocation": 13.33,
+                "price": 390.0,
+                "status": "executed"
+            },
+            {
+                "ticker": "HWM",
+                "return_5d": -5.28,
+                "allocation": 5.28,
+                "price": 209.16,
+                "status": "executed"
+            },
+            {
+                "ticker": "IBKR",
+                "return_5d": -12.96,
+                "allocation": 12.96,
+                "price": 71.19,
+                "status": "executed"
+            },
+            {
+                "ticker": "IBM",
+                "return_5d": -9.18,
+                "allocation": 9.18,
+                "price": 224.44,
+                "status": "executed"
+            },
+            {
+                "ticker": "IEX",
+                "return_5d": -7.57,
+                "allocation": 7.57,
+                "price": 219.64,
+                "status": "executed"
+            },
+            {
+                "ticker": "ILMN",
+                "return_5d": -6.85,
+                "allocation": 6.85,
+                "price": 192.82,
+                "status": "executed"
+            },
+            {
+                "ticker": "INCY",
+                "return_5d": -5.25,
+                "allocation": 5.25,
+                "price": 114.62,
+                "status": "executed"
+            },
+            {
+                "ticker": "INTC",
+                "return_5d": -14.05,
+                "allocation": 14.05,
+                "price": 51.28,
+                "status": "executed"
+            },
+            {
+                "ticker": "INTU",
+                "return_5d": -20.85,
+                "allocation": 20.85,
+                "price": 270.44,
+                "status": "executed"
+            },
+            {
+                "ticker": "IP",
+                "return_5d": -10.62,
+                "allocation": 10.62,
+                "price": 30.36,
+                "status": "executed"
+            },
+            {
+                "ticker": "IQV",
+                "return_5d": -7.28,
+                "allocation": 7.28,
+                "price": 245.82,
+                "status": "executed"
+            },
+            {
+                "ticker": "IR",
+                "return_5d": -7.95,
+                "allocation": 7.95,
+                "price": 78.3,
+                "status": "executed"
+            },
+            {
+                "ticker": "IRM",
+                "return_5d": -10.14,
+                "allocation": 10.14,
+                "price": 102.22,
+                "status": "executed"
+            },
+            {
+                "ticker": "ISRG",
+                "return_5d": -10.04,
+                "allocation": 10.04,
+                "price": 399.05,
+                "status": "executed"
+            },
+            {
+                "ticker": "IT",
+                "return_5d": -9.19,
+                "allocation": 9.19,
+                "price": 174.49,
+                "status": "executed"
+            },
+            {
+                "ticker": "IVZ",
+                "return_5d": -8.33,
+                "allocation": 8.33,
+                "price": 26.51,
+                "status": "executed"
+            },
+            {
+                "ticker": "JBHT",
+                "return_5d": -6.15,
+                "allocation": 6.15,
+                "price": 218.54,
+                "status": "executed"
+            },
+            {
+                "ticker": "JBL",
+                "return_5d": -11.17,
+                "allocation": 11.17,
+                "price": 225.77,
+                "status": "executed"
+            },
+            {
+                "ticker": "JCI",
+                "return_5d": -6.57,
+                "allocation": 6.57,
+                "price": 130.18,
+                "status": "executed"
+            },
+            {
+                "ticker": "JNJ",
+                "return_5d": -5.35,
+                "allocation": 5.35,
+                "price": 270.47,
+                "status": "executed"
+            },
+            {
+                "ticker": "JPM",
+                "return_5d": -10.3,
+                "allocation": 10.3,
+                "price": 310.53,
+                "status": "executed"
+            },
+            {
+                "ticker": "KEY",
+                "return_5d": -9.37,
+                "allocation": 9.37,
+                "price": 19.45,
+                "status": "executed"
+            },
+            {
+                "ticker": "KEYS",
+                "return_5d": -12.15,
+                "allocation": 12.15,
+                "price": 261.51,
+                "status": "executed"
+            },
+            {
+                "ticker": "KKR",
+                "return_5d": -9.51,
+                "allocation": 9.51,
+                "price": 88.54,
+                "status": "executed"
+            },
+            {
+                "ticker": "KLAC",
+                "return_5d": -16.58,
+                "allocation": 16.58,
+                "price": 126.87,
+                "status": "executed"
+            },
+            {
+                "ticker": "LDOS",
+                "return_5d": -6.37,
+                "allocation": 6.37,
+                "price": 122.21,
+                "status": "executed"
+            },
+            {
+                "ticker": "LHX",
+                "return_5d": -8.25,
+                "allocation": 8.25,
+                "price": 249.89,
+                "status": "executed"
+            },
+            {
+                "ticker": "LITE",
+                "return_5d": -22.81,
+                "allocation": 22.81,
+                "price": 460.54,
+                "status": "rejected"
+            },
+            {
+                "ticker": "LLY",
+                "return_5d": -6.68,
+                "allocation": 6.68,
+                "price": 1347.11,
+                "status": "executed"
+            },
+            {
+                "ticker": "LMT",
+                "return_5d": -5.12,
+                "allocation": 5.12,
+                "price": 565.5,
+                "status": "executed"
+            },
+            {
+                "ticker": "LRCX",
+                "return_5d": -18.88,
+                "allocation": 18.88,
+                "price": 183.27,
+                "status": "executed"
+            },
+            {
+                "ticker": "LYB",
+                "return_5d": -13.33,
+                "allocation": 13.33,
+                "price": 55.84,
+                "status": "executed"
+            },
+            {
+                "ticker": "MPC",
+                "return_5d": -11.2,
+                "allocation": 11.2,
+                "price": 367.19,
+                "status": "executed"
+            },
+            {
+                "ticker": "MTB",
+                "return_5d": -5.8,
+                "allocation": 5.8,
+                "price": 208.3,
+                "status": "executed"
+            },
+            {
+                "ticker": "PODD",
+                "return_5d": -12.66,
+                "allocation": 12.66,
+                "price": 133.17,
+                "status": "executed"
+            },
+            {
+                "ticker": "HOOD",
+                "return_5d": -20.15,
+                "allocation": 20.15,
+                "price": 62.17,
+                "status": "executed"
+            },
+            {
+                "ticker": "MA",
+                "return_5d": -5.38,
+                "allocation": 5.38,
+                "price": 625.59,
+                "status": "executed"
+            },
+            {
+                "ticker": "MCHP",
+                "return_5d": -10.12,
+                "allocation": 10.12,
+                "price": 55.44,
+                "status": "executed"
+            },
+            {
+                "ticker": "MCO",
+                "return_5d": -8.14,
+                "allocation": 8.14,
+                "price": 466.83,
+                "status": "executed"
+            },
+            {
+                "ticker": "MET",
+                "return_5d": -6.8,
+                "allocation": 6.8,
+                "price": 95.67,
+                "status": "executed"
+            },
+            {
+                "ticker": "META",
+                "return_5d": -12.6,
+                "allocation": 12.6,
+                "price": 560.84,
+                "status": "executed"
+            },
+            {
+                "ticker": "MNST",
+                "return_5d": -5.96,
+                "allocation": 5.96,
+                "price": 43.69,
+                "status": "executed"
+            },
+            {
+                "ticker": "MOS",
+                "return_5d": -14.87,
+                "allocation": 14.87,
+                "price": 18.66,
+                "status": "executed"
+            },
+            {
+                "ticker": "MPWR",
+                "return_5d": -17.87,
+                "allocation": 17.87,
+                "price": 1142.05,
+                "status": "rejected"
+            },
+            {
+                "ticker": "MRK",
+                "return_5d": -9.5,
+                "allocation": 9.5,
+                "price": 133.72,
+                "status": "executed"
+            },
+            {
+                "ticker": "MRNA",
+                "return_5d": -12.7,
+                "allocation": 12.7,
+                "price": 195.0,
+                "status": "executed"
+            },
+            {
+                "ticker": "MRVL",
+                "return_5d": -22.0,
+                "allocation": 22.0,
+                "price": 122.28,
+                "status": "rejected"
+            },
+            {
+                "ticker": "MS",
+                "return_5d": -13.1,
+                "allocation": 13.1,
+                "price": 165.67,
+                "status": "executed"
+            },
+            {
+                "ticker": "MSCI",
+                "return_5d": -7.25,
+                "allocation": 7.25,
+                "price": 610.48,
+                "status": "executed"
+            },
+            {
+                "ticker": "MSFT",
+                "return_5d": -7.33,
+                "allocation": 7.33,
+                "price": 484.52,
+                "status": "executed"
+            },
+            {
+                "ticker": "MU",
+                "return_5d": -23.62,
+                "allocation": 23.62,
+                "price": 594.51,
+                "status": "executed"
+            },
+            {
+                "ticker": "NCLH",
+                "return_5d": -10.97,
+                "allocation": 10.97,
+                "price": 15.99,
+                "status": "executed"
+            },
+            {
+                "ticker": "NDAQ",
+                "return_5d": -5.12,
+                "allocation": 5.12,
+                "price": 102.92,
+                "status": "executed"
+            },
+            {
+                "ticker": "NDSN",
+                "return_5d": -5.4,
+                "allocation": 5.4,
+                "price": 307.22,
+                "status": "executed"
+            },
+            {
+                "ticker": "NEM",
+                "return_5d": -16.32,
+                "allocation": 16.32,
+                "price": 94.68,
+                "status": "executed"
+            },
+            {
+                "ticker": "NFLX",
+                "return_5d": -8.72,
+                "allocation": 8.72,
+                "price": 56.73,
+                "status": "executed"
+            },
+            {
+                "ticker": "NKE",
+                "return_5d": -13.35,
+                "allocation": 13.35,
+                "price": 32.92,
+                "status": "executed"
+            },
+            {
+                "ticker": "NRG",
+                "return_5d": -9.58,
+                "allocation": 9.58,
+                "price": 87.8,
+                "status": "executed"
+            },
+            {
+                "ticker": "NSC",
+                "return_5d": -5.15,
+                "allocation": 5.15,
+                "price": 311.01,
+                "status": "executed"
+            },
+            {
+                "ticker": "NTAP",
+                "return_5d": -13.08,
+                "allocation": 13.08,
+                "price": 157.65,
+                "status": "executed"
+            },
+            {
+                "ticker": "NTRS",
+                "return_5d": -9.0,
+                "allocation": 9.0,
+                "price": 162.2,
+                "status": "executed"
+            },
+            {
+                "ticker": "NVDA",
+                "return_5d": -22.92,
+                "allocation": 22.92,
+                "price": 125.53,
+                "status": "executed"
+            },
+            {
+                "ticker": "NVR",
+                "return_5d": -6.59,
+                "allocation": 6.59,
+                "price": 5468.04,
+                "status": "rejected"
+            },
+            {
+                "ticker": "NWS",
+                "return_5d": -6.76,
+                "allocation": 6.76,
+                "price": 27.87,
+                "status": "executed"
+            },
+            {
+                "ticker": "NWSA",
+                "return_5d": -7.12,
+                "allocation": 7.12,
+                "price": 25.05,
+                "status": "executed"
+            },
+            {
+                "ticker": "NXPI",
+                "return_5d": -11.29,
+                "allocation": 11.29,
+                "price": 235.15,
+                "status": "executed"
+            },
+            {
+                "ticker": "OKE",
+                "return_5d": -5.99,
+                "allocation": 5.99,
+                "price": 84.37,
+                "status": "executed"
+            },
+            {
+                "ticker": "ON",
+                "return_5d": -14.38,
+                "allocation": 14.38,
+                "price": 60.84,
+                "status": "executed"
+            },
+            {
+                "ticker": "ORCL",
+                "return_5d": -19.27,
+                "allocation": 19.27,
+                "price": 101.19,
+                "status": "executed"
+            },
+            {
+                "ticker": "OXY",
+                "return_5d": -8.26,
+                "allocation": 8.26,
+                "price": 53.9,
+                "status": "executed"
+            },
+            {
+                "ticker": "PFE",
+                "return_5d": -5.16,
+                "allocation": 5.16,
+                "price": 27.4,
+                "status": "executed"
+            },
+            {
+                "ticker": "PFG",
+                "return_5d": -7.9,
+                "allocation": 7.9,
+                "price": 104.58,
+                "status": "executed"
+            },
+            {
+                "ticker": "PH",
+                "return_5d": -8.77,
+                "allocation": 8.77,
+                "price": 871.86,
+                "status": "executed"
+            },
+            {
+                "ticker": "PKG",
+                "return_5d": -6.71,
+                "allocation": 6.71,
+                "price": 234.18,
+                "status": "executed"
+            },
+            {
+                "ticker": "PLTR",
+                "return_5d": -14.58,
+                "allocation": 14.58,
+                "price": 143.49,
+                "status": "executed"
+            },
+            {
+                "ticker": "PM",
+                "return_5d": -7.47,
+                "allocation": 7.47,
+                "price": 184.09,
+                "status": "executed"
+            },
+            {
+                "ticker": "PNC",
+                "return_5d": -8.25,
+                "allocation": 8.25,
+                "price": 213.12,
+                "status": "executed"
+            },
+            {
+                "ticker": "PNW",
+                "return_5d": -5.35,
+                "allocation": 5.35,
+                "price": 101.28,
+                "status": "executed"
+            },
+            {
+                "ticker": "PSX",
+                "return_5d": -9.19,
+                "allocation": 9.19,
+                "price": 239.33,
+                "status": "executed"
+            },
+            {
+                "ticker": "PWR",
+                "return_5d": -7.14,
+                "allocation": 7.14,
+                "price": 559.03,
+                "status": "rejected"
+            },
+            {
+                "ticker": "PYPL",
+                "return_5d": -10.1,
+                "allocation": 10.1,
+                "price": 53.29,
+                "status": "executed"
+            },
+            {
+                "ticker": "Q",
+                "return_5d": -12.58,
+                "allocation": 12.58,
+                "price": 103.47,
+                "status": "executed"
+            },
+            {
+                "ticker": "QCOM",
+                "return_5d": -13.06,
+                "allocation": 13.06,
+                "price": 149.94,
+                "status": "executed"
+            },
+            {
+                "ticker": "RCL",
+                "return_5d": -8.29,
+                "allocation": 8.29,
+                "price": 296.48,
+                "status": "executed"
+            },
+            {
+                "ticker": "RDDT",
+                "return_5d": -13.33,
+                "allocation": 13.33,
+                "price": 85.33,
+                "status": "executed"
+            },
+            {
+                "ticker": "RF",
+                "return_5d": -7.83,
+                "allocation": 7.83,
+                "price": 26.6,
+                "status": "executed"
+            },
+            {
+                "ticker": "RJF",
+                "return_5d": -7.6,
+                "allocation": 7.6,
+                "price": 155.82,
+                "status": "executed"
+            },
+            {
+                "ticker": "RL",
+                "return_5d": -5.09,
+                "allocation": 5.09,
+                "price": 366.65,
+                "status": "executed"
+            },
+            {
+                "ticker": "ROK",
+                "return_5d": -9.75,
+                "allocation": 9.75,
+                "price": 361.93,
+                "status": "executed"
+            },
+            {
+                "ticker": "ROST",
+                "return_5d": -7.86,
+                "allocation": 7.86,
+                "price": 213.46,
+                "status": "executed"
+            },
+            {
+                "ticker": "RVTY",
+                "return_5d": -5.94,
+                "allocation": 5.94,
+                "price": 145.22,
+                "status": "executed"
+            },
+            {
+                "ticker": "CRM",
+                "return_5d": -17.09,
+                "allocation": 17.09,
+                "price": 180.62,
+                "status": "executed"
+            },
+            {
+                "ticker": "GWW",
+                "return_5d": -8.86,
+                "allocation": 8.86,
+                "price": 1357.35,
+                "status": "executed"
+            },
+            {
+                "ticker": "NOW",
+                "return_5d": -14.32,
+                "allocation": 14.32,
+                "price": 87.61,
+                "status": "executed"
+            },
+            {
+                "ticker": "SBAC",
+                "return_5d": -8.46,
+                "allocation": 8.46,
+                "price": 173.33,
+                "status": "executed"
+            },
+            {
+                "ticker": "SKYD",
+                "return_5d": -17.55,
+                "allocation": 17.55,
+                "price": 6.2,
+                "status": "rejected"
+            },
+            {
+                "ticker": "SLB",
+                "return_5d": -11.19,
+                "allocation": 11.19,
+                "price": 45.89,
+                "status": "executed"
+            },
+            {
+                "ticker": "SMCI",
+                "return_5d": -19.43,
+                "allocation": 19.43,
+                "price": 21.65,
+                "status": "executed"
+            },
+            {
+                "ticker": "SNA",
+                "return_5d": -5.36,
+                "allocation": 5.36,
+                "price": 348.88,
+                "status": "executed"
+            },
+            {
+                "ticker": "SNDK",
+                "return_5d": -28.37,
+                "allocation": 28.37,
+                "price": 79.24,
+                "status": "executed"
+            },
+            {
+                "ticker": "SNPS",
+                "return_5d": -12.97,
+                "allocation": 12.97,
+                "price": 396.17,
+                "status": "executed"
+            },
+            {
+                "ticker": "SOLV",
+                "return_5d": -5.14,
+                "allocation": 5.14,
+                "price": 84.5,
+                "status": "executed"
+            },
+            {
+                "ticker": "SPGI",
+                "return_5d": -7.18,
+                "allocation": 7.18,
+                "price": 439.57,
+                "status": "executed"
+            },
+            {
+                "ticker": "STLD",
+                "return_5d": -10.23,
+                "allocation": 10.23,
+                "price": 205.96,
+                "status": "executed"
+            },
+            {
+                "ticker": "STT",
+                "return_5d": -10.42,
+                "allocation": 10.42,
+                "price": 155.38,
+                "status": "executed"
+            },
+            {
+                "ticker": "STX",
+                "return_5d": -13.49,
+                "allocation": 13.49,
+                "price": 457.01,
+                "status": "executed"
+            },
+            {
+                "ticker": "SW",
+                "return_5d": -10.98,
+                "allocation": 10.98,
+                "price": 37.7,
+                "status": "executed"
+            },
+            {
+                "ticker": "SWK",
+                "return_5d": -5.87,
+                "allocation": 5.87,
+                "price": 106.62,
+                "status": "executed"
+            },
+            {
+                "ticker": "SWKS",
+                "return_5d": -17.82,
+                "allocation": 17.82,
+                "price": 73.91,
+                "status": "executed"
+            },
+            {
+                "ticker": "SYF",
+                "return_5d": -6.21,
+                "allocation": 6.21,
+                "price": 67.76,
+                "status": "executed"
+            },
+            {
+                "ticker": "TDG",
+                "return_5d": -7.89,
+                "allocation": 7.89,
+                "price": 1121.22,
+                "status": "executed"
+            },
+            {
+                "ticker": "TDY",
+                "return_5d": -7.02,
+                "allocation": 7.02,
+                "price": 598.56,
+                "status": "executed"
+            },
+            {
+                "ticker": "TEL",
+                "return_5d": -7.57,
+                "allocation": 7.57,
+                "price": 199.97,
+                "status": "executed"
+            },
+            {
+                "ticker": "TER",
+                "return_5d": -17.94,
+                "allocation": 17.94,
+                "price": 204.77,
+                "status": "rejected"
+            },
+            {
+                "ticker": "TFC",
+                "return_5d": -8.32,
+                "allocation": 8.32,
+                "price": 45.81,
+                "status": "executed"
+            },
+            {
+                "ticker": "TKO",
+                "return_5d": -8.92,
+                "allocation": 8.92,
+                "price": 177.99,
+                "status": "executed"
+            },
+            {
+                "ticker": "TPL",
+                "return_5d": -8.38,
+                "allocation": 8.38,
+                "price": 267.44,
+                "status": "executed"
+            },
+            {
+                "ticker": "TPR",
+                "return_5d": -9.36,
+                "allocation": 9.36,
+                "price": 120.02,
+                "status": "executed"
+            },
+            {
+                "ticker": "TRGP",
+                "return_5d": -6.4,
+                "allocation": 6.4,
+                "price": 278.3,
+                "status": "executed"
+            },
+            {
+                "ticker": "TRMB",
+                "return_5d": -9.02,
+                "allocation": 9.02,
+                "price": 50.62,
+                "status": "executed"
+            },
+            {
+                "ticker": "TROW",
+                "return_5d": -7.29,
+                "allocation": 7.29,
+                "price": 100.99,
+                "status": "executed"
+            },
+            {
+                "ticker": "TSLA",
+                "return_5d": -11.38,
+                "allocation": 11.38,
+                "price": 345.82,
+                "status": "executed"
+            },
+            {
+                "ticker": "TT",
+                "return_5d": -7.58,
+                "allocation": 7.58,
+                "price": 386.29,
+                "status": "executed"
+            },
+            {
+                "ticker": "TTWO",
+                "return_5d": -7.82,
+                "allocation": 7.82,
+                "price": 210.0,
+                "status": "executed"
+            },
+            {
+                "ticker": "TWLO",
+                "return_5d": -18.52,
+                "allocation": 18.52,
+                "price": 172.1,
+                "status": "executed"
+            },
+            {
+                "ticker": "TXN",
+                "return_5d": -13.13,
+                "allocation": 13.13,
+                "price": 263.75,
+                "status": "executed"
+            },
+            {
+                "ticker": "UAL",
+                "return_5d": -7.57,
+                "allocation": 7.57,
+                "price": 101.03,
+                "status": "executed"
+            },
+            {
+                "ticker": "UBER",
+                "return_5d": -8.93,
+                "allocation": 8.93,
+                "price": 63.47,
+                "status": "executed"
+            },
+            {
+                "ticker": "UHS",
+                "return_5d": -7.54,
+                "allocation": 7.54,
+                "price": 179.43,
+                "status": "executed"
+            },
+            {
+                "ticker": "ULTA",
+                "return_5d": -6.8,
+                "allocation": 6.8,
+                "price": 615.74,
+                "status": "executed"
+            },
+            {
+                "ticker": "UNH",
+                "return_5d": -16.59,
+                "allocation": 16.59,
+                "price": 339.85,
+                "status": "executed"
+            },
+            {
+                "ticker": "UNP",
+                "return_5d": -5.01,
+                "allocation": 5.01,
+                "price": 287.29,
+                "status": "executed"
+            },
+            {
+                "ticker": "URI",
+                "return_5d": -13.44,
+                "allocation": 13.44,
+                "price": 973.43,
+                "status": "executed"
+            },
+            {
+                "ticker": "USB",
+                "return_5d": -8.1,
+                "allocation": 8.1,
+                "price": 56.05,
+                "status": "executed"
+            },
+            {
+                "ticker": "V",
+                "return_5d": -5.61,
+                "allocation": 5.61,
+                "price": 401.87,
+                "status": "executed"
+            },
+            {
+                "ticker": "VEEV",
+                "return_5d": -11.71,
+                "allocation": 11.71,
+                "price": 266.22,
+                "status": "executed"
+            },
+            {
+                "ticker": "VLO",
+                "return_5d": -12.02,
+                "allocation": 12.02,
+                "price": 334.18,
+                "status": "executed"
+            },
+            {
+                "ticker": "VRT",
+                "return_5d": -17.73,
+                "allocation": 17.73,
+                "price": 166.24,
+                "status": "rejected"
+            },
+            {
+                "ticker": "VST",
+                "return_5d": -13.35,
+                "allocation": 13.35,
+                "price": 115.25,
+                "status": "executed"
+            },
+            {
+                "ticker": "VTRS",
+                "return_5d": -5.72,
+                "allocation": 5.72,
+                "price": 19.63,
+                "status": "executed"
+            },
+            {
+                "ticker": "VYLR",
+                "return_5d": -6.13,
+                "allocation": 6.13,
+                "price": 68.09,
+                "status": "executed"
+            },
+            {
+                "ticker": "WAB",
+                "return_5d": -9.52,
+                "allocation": 9.52,
+                "price": 269.31,
+                "status": "executed"
+            },
+            {
+                "ticker": "WDAY",
+                "return_5d": -11.16,
+                "allocation": 11.16,
+                "price": 174.52,
+                "status": "executed"
+            },
+            {
+                "ticker": "WDC",
+                "return_5d": -11.68,
+                "allocation": 11.68,
+                "price": 261.11,
+                "status": "executed"
+            },
+            {
+                "ticker": "WFC",
+                "return_5d": -8.63,
+                "allocation": 8.63,
+                "price": 78.62,
+                "status": "executed"
+            },
+            {
+                "ticker": "WMB",
+                "return_5d": -6.92,
+                "allocation": 6.92,
+                "price": 64.31,
+                "status": "executed"
+            },
+            {
+                "ticker": "WSM",
+                "return_5d": -17.06,
+                "allocation": 17.06,
+                "price": 210.7,
+                "status": "executed"
+            },
+            {
+                "ticker": "WST",
+                "return_5d": -6.27,
+                "allocation": 6.27,
+                "price": 390.3,
+                "status": "executed"
+            },
+            {
+                "ticker": "WY",
+                "return_5d": -5.86,
+                "allocation": 5.86,
+                "price": 19.59,
+                "status": "executed"
+            },
+            {
+                "ticker": "WYNN",
+                "return_5d": -5.2,
+                "allocation": 5.2,
+                "price": 80.4,
+                "status": "executed"
+            },
+            {
+                "ticker": "ZBRA",
+                "return_5d": -6.94,
+                "allocation": 6.94,
+                "price": 301.53,
+                "status": "executed"
+            },
+            {
+                "ticker": "ZTS",
+                "return_5d": -5.62,
+                "allocation": 5.62,
+                "price": 79.11,
+                "status": "executed"
+            }
+        ],
+        "short_signals": [
+            {
+                "ticker": "TSN",
+                "return_5d": 10.71,
+                "allocation": 10.71,
+                "price": 65.12,
+                "status": "executed"
+            }
+        ],
+        "evaluated_trades": 36,
+        "winning_trades": 24,
+        "last_week_pnl": 35.31
     }
 ]
