@@ -10611,5 +10611,16 @@
         "evaluated_trades": 36,
         "winning_trades": 24,
         "last_week_pnl": 35.31
+    },
+    {
+        "date": "2026-11-27",
+        "universe_size": 503,
+        "long_count": 0,
+        "short_count": 0,
+        "long_signals": [],
+        "short_signals": [],
+        "evaluated_trades": 1,
+        "winning_trades": 1,
+        "last_week_pnl": 0.57
     }
 ]
