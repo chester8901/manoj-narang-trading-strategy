@@ -12556,5 +12556,186 @@
         "evaluated_trades": 196,
         "winning_trades": 128,
         "last_week_pnl": 51.12
+    },
+    {
+        "date": "2026-12-24",
+        "universe_size": 503,
+        "long_count": 18,
+        "short_count": 6,
+        "long_signals": [
+            {
+                "ticker": "AMAT",
+                "return_5d": -8.9,
+                "allocation": 8.9,
+                "price": 297.52,
+                "status": "executed"
+            },
+            {
+                "ticker": "AMD",
+                "return_5d": -5.14,
+                "allocation": 5.14,
+                "price": 481.1,
+                "status": "executed"
+            },
+            {
+                "ticker": "CDNS",
+                "return_5d": -13.2,
+                "allocation": 13.2,
+                "price": 279.62,
+                "status": "executed"
+            },
+            {
+                "ticker": "CIEN",
+                "return_5d": -10.26,
+                "allocation": 10.26,
+                "price": 267.35,
+                "status": "executed"
+            },
+            {
+                "ticker": "COHR",
+                "return_5d": -10.43,
+                "allocation": 10.43,
+                "price": 257.4,
+                "status": "rejected"
+            },
+            {
+                "ticker": "HAS",
+                "return_5d": -6.62,
+                "allocation": 6.62,
+                "price": 107.53,
+                "status": "rejected"
+            },
+            {
+                "ticker": "KEYS",
+                "return_5d": -6.94,
+                "allocation": 6.94,
+                "price": 307.63,
+                "status": "rejected"
+            },
+            {
+                "ticker": "KLAC",
+                "return_5d": -8.39,
+                "allocation": 8.39,
+                "price": 138.6,
+                "status": "executed"
+            },
+            {
+                "ticker": "LITE",
+                "return_5d": -9.59,
+                "allocation": 9.59,
+                "price": 632.33,
+                "status": "rejected"
+            },
+            {
+                "ticker": "LRCX",
+                "return_5d": -10.32,
+                "allocation": 10.32,
+                "price": 179.05,
+                "status": "executed"
+            },
+            {
+                "ticker": "MRVL",
+                "return_5d": -9.1,
+                "allocation": 9.1,
+                "price": 160.61,
+                "status": "rejected"
+            },
+            {
+                "ticker": "MPWR",
+                "return_5d": -6.8,
+                "allocation": 6.8,
+                "price": 1435.27,
+                "status": "rejected"
+            },
+            {
+                "ticker": "MU",
+                "return_5d": -11.59,
+                "allocation": 11.59,
+                "price": 760.19,
+                "status": "executed"
+            },
+            {
+                "ticker": "Q",
+                "return_5d": -7.35,
+                "allocation": 7.35,
+                "price": 107.67,
+                "status": "executed"
+            },
+            {
+                "ticker": "SNDK",
+                "return_5d": -9.41,
+                "allocation": 9.41,
+                "price": 87.46,
+                "status": "executed"
+            },
+            {
+                "ticker": "SNPS",
+                "return_5d": -10.24,
+                "allocation": 10.24,
+                "price": 425.73,
+                "status": "rejected"
+            },
+            {
+                "ticker": "TER",
+                "return_5d": -13.66,
+                "allocation": 13.66,
+                "price": 220.35,
+                "status": "executed"
+            },
+            {
+                "ticker": "WDC",
+                "return_5d": -5.33,
+                "allocation": 5.33,
+                "price": 359.77,
+                "status": "rejected"
+            }
+        ],
+        "short_signals": [
+            {
+                "ticker": "APP",
+                "return_5d": 12.35,
+                "allocation": 12.35,
+                "price": 505.65,
+                "status": "executed"
+            },
+            {
+                "ticker": "FTNT",
+                "return_5d": 12.63,
+                "allocation": 12.63,
+                "price": 202.14,
+                "status": "executed"
+            },
+            {
+                "ticker": "P",
+                "return_5d": 10.76,
+                "allocation": 10.76,
+                "price": 140.69,
+                "status": "executed"
+            },
+            {
+                "ticker": "HPQ",
+                "return_5d": 13.66,
+                "allocation": 13.66,
+                "price": 32.94,
+                "status": "executed"
+            },
+            {
+                "ticker": "RDDT",
+                "return_5d": 14.66,
+                "allocation": 14.66,
+                "price": 115.27,
+                "status": "rejected"
+            },
+            {
+                "ticker": "TMUS",
+                "return_5d": 10.49,
+                "allocation": 10.49,
+                "price": 172.89,
+                "status": "executed"
+            }
+        ],
+        "evaluated_trades": 75,
+        "winning_trades": 49,
+        "last_week_pnl": 8.86
     }
 ]
